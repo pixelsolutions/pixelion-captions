@@ -2,6 +2,8 @@
 
 Pixelion Captions for macOS ships as a code-signed `.pkg` installer that places the plugin bundle (`pixelion-captions.plugin`) in the OBS plugins folder for you. It is a **universal binary** (Apple silicon + Intel) for **macOS 13.7 (Ventura) and later**.
 
+**Account requirement:** The published 0.1.2 installers require a Pixelion.ai account to start live transcription (a free account is sufficient). Translation requires a Pixelion Pro plan. Guest mode is unreleased.
+
 > **Close OBS first.** Close OBS Studio completely before installing or updating the plugin.
 
 ---
@@ -38,7 +40,7 @@ When it finishes you'll see a success screen. Click **Close**.
 
 ## 3. Open the dock in OBS
 
-Launch OBS Studio (tested up to 32.2.2). Once the plugin loads it appears in the OBS source/plugin list. Open the dock from **Docks > Pixelion Captions**, then sign in to start captions.
+Launch OBS Studio (tested up to 32.2.2). Once the plugin loads it appears in the OBS source/plugin list. Open the dock from **Docks > Pixelion Captions**, then sign in to your Pixelion account before starting captions.
 
 ![OBS Docks menu with Pixelion Captions selected and the dock open on macOS](https://raw.githubusercontent.com/pixelsolutions/pixelion-captions/main/docs/wiki/images/macos_pkg_05.png)
 

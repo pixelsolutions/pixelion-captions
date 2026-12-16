@@ -7,6 +7,8 @@ Pixelion Captions runs on **Windows x64** with OBS Studio (tested up to 32.2.2).
 
 Both deliver the same plugin. The installer is easier and gives you a clean uninstall; the ZIP gives you full control over where files land.
 
+**Account requirement:** The published 0.1.2 installers require a Pixelion.ai account to start live transcription (a free account is sufficient). Translation requires a Pixelion Pro plan. Guest mode is unreleased.
+
 > **Close OBS first.** OBS locks the plugin files while it runs, so close it completely before installing, updating, or uninstalling.
 
 ---
@@ -62,7 +64,7 @@ Click **Finish** to close the wizard.
 
 ### 7. Open the dock in OBS
 
-Open OBS Studio. From the top menu choose **Docks > Pixelion Captions**. The dock appears on the right, and you can sign in to start captions.
+Open OBS Studio. From the top menu choose **Docks > Pixelion Captions**. The dock appears on the right. Sign in to your Pixelion account before starting captions.
 
 ![OBS Docks menu with Pixelion Captions selected and the dock open](https://raw.githubusercontent.com/pixelsolutions/pixelion-captions/main/docs/wiki/images/mswin_exe_05.jpg)
 
@@ -85,6 +87,7 @@ Use this if you prefer not to run the installer.
    C:\ProgramData\obs-studio\plugins\pixelion-captions\data\...
    ```
 4. Open OBS Studio and choose **Docks > Pixelion Captions**.
+5. Sign in to your Pixelion account before starting captions.
 
 <!-- SCREENSHOT (optional): extracted folder copied into C:\ProgramData\obs-studio\plugins -->
 <!-- ![Plugin folder placed under ProgramData](images/win-05-manual-zip.png) -->
