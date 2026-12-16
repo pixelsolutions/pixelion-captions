@@ -16,7 +16,7 @@ Captions shown live in a scene, over your webcam and content:
 
 You need OBS Studio on Windows x64 or macOS 13.7 (Ventura) and later, and an internet connection. The published [0.1.2 installers](https://github.com/pixelsolutions/pixelion-captions/releases/tag/0.1.2) require a Pixelion.ai account for transcription (a free account is sufficient). Translation requires a Pixelion Pro plan. Available minutes and session limits depend on your subscription.
 
-The plugin has been tested up to OBS Studio 32.2.2 and is built against the OBS Studio 31.1.1 development dependencies. Compatibility with other OBS versions has not been confirmed. The macOS build is a universal binary (Apple silicon + Intel). There are no plans for a Linux version.
+The plugin has been tested up to OBS Studio 32.2.2 and is built against the OBS Studio 32.2.2 development dependencies. Compatibility with other OBS versions has not been confirmed. The macOS build is a universal binary (Apple silicon + Intel). There are no plans for a Linux version.
 
 ## Install
 
